@@ -1,1 +1,5 @@
 ### General
+* [[Home]]
+
+### FAQ
+* [[FAQ]]
