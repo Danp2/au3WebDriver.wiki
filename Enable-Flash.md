@@ -1,0 +1,1 @@
+$sDesiredCapabilities = '{"capabilities": {"alwaysMatch": {"moz:firefoxOptions": {"prefs": {"dom.ipc.plugins.enabled.libflashplayer.so": true, "plugin.state.flash": 2}}}}}'
