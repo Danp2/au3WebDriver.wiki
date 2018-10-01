@@ -2,4 +2,4 @@
 * [[Home]]
 
 ### FAQ
-* [[How to connect to existing browser instance]]
+* [[Connecting to existing browser instance]]
